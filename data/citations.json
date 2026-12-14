@@ -1,0 +1,223 @@
+{
+  "schema": "citation.snapshot",
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T02:28:14.555Z",
+  "generator": {
+    "name": "CiteBeat",
+    "version": "0.5.0"
+  },
+  "source": {
+    "provider": "scholar",
+    "authorId": "AJXeD2wAAAAJ",
+    "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
+    "fetchedAt": "2026-12-14T02:14:23.633Z"
+  },
+  "metrics": {
+    "citations": 339,
+    "hIndex": 11,
+    "i10Index": 11,
+    "paperCount": 27
+  },
+  "period": {
+    "mode": "weekly",
+    "startedAt": "2026-12-14T02:14:23.633Z",
+    "citationDelta": 0
+  },
+  "papers": [
+    {
+      "id": "AJXeD2wAAAAJ:Tyk-4Ss8FVUC",
+      "title": "Gene expression prediction from histology images via hypergraph neural networks",
+      "citations": 64,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ATyk-4Ss8FVUC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:Y0pCki6q_DkC",
+      "title": "DrugFormer: Graph‐Enhanced language model to predict drug sensitivity",
+      "citations": 41,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AY0pCki6q_DkC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:aqlVkmm33-oC",
+      "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
+      "citations": 37,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AaqlVkmm33-oC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:u-x6o8ySG0sC",
+      "title": "A blockchain-based crowdsourcing loan platform for funding higher education in developing countries",
+      "citations": 37,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3Au-x6o8ySG0sC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:Zph67rFs4hoC",
+      "title": "GUDN: A novel guide network with label reinforcement strategy for extreme multi-label text classification",
+      "citations": 27,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AZph67rFs4hoC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:zYLM7Y9cAGgC",
+      "title": "AntiFormer: graph enhanced large language model for binding affinity prediction",
+      "citations": 25,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AzYLM7Y9cAGgC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:ULOm3_A8WrAC",
+      "title": "Integration of Genetic and Imaging Data for Alzheimer's Disease Diagnosis and Interpretation",
+      "citations": 19,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AULOm3_A8WrAC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:Se3iqnhoufwC",
+      "title": "Heterogeneous collaborative filtering contrastive learning for social recommendation",
+      "citations": 18,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ASe3iqnhoufwC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:0EnyYjriUFMC",
+      "title": "HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles",
+      "citations": 17,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A0EnyYjriUFMC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:roLk4NBRz8UC",
+      "title": "PhenoProfiler: advancing phenotypic learning for image-based drug discovery",
+      "citations": 15,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AroLk4NBRz8UC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:qjMakFHDy7sC",
+      "title": "Self-supervised hypergraph learning for enhanced multimodal representation",
+      "citations": 11,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AqjMakFHDy7sC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:UeHWp8X0CEIC",
+      "title": "Dual trustworthy mechanism for illness classification with multi-modality data",
+      "citations": 7,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AUeHWp8X0CEIC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:YsMSGLbcyi4C",
+      "title": "Research on the impact of pointing gestures based on computer vision technology on classroom concentration",
+      "citations": 5,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AYsMSGLbcyi4C"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:ZeXyd9-uunAC",
+      "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
+      "citations": 4,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AZeXyd9-uunAC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:9ZlFYXVOiuMC",
+      "title": "DrugClaw and DrugAudit: A Primary-Source-Grounded Agent and Authority-Aware Benchmark for Drug-Information Question Answering",
+      "citations": 3,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A9ZlFYXVOiuMC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:IjCSPb-OGe4C",
+      "title": "Enhancing question generation with syntactic details and multi-level attention mechanism",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AIjCSPb-OGe4C"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:QIV2ME_5wuYC",
+      "title": "scDeepAPA: a deep learning framework for single-cell alternative polyadenylation identification",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AQIV2ME_5wuYC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:YOwf2qJgpHMC",
+      "title": "KE-LPG: Toward Semantic Refinement for Lesson Plan Generation",
+      "citations": 2,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AYOwf2qJgpHMC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:2osOgNQ5qMEC",
+      "title": "Automatic teaching plan grading with distilled multimodal education knowledge",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A2osOgNQ5qMEC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:4DMP91E08xMC",
+      "title": "A hierarchical Bayesian framework for inferring mitochondrial clonal selection from single-cell data",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A4DMP91E08xMC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:mVmsd5A6BfQC",
+      "title": "UniD : A Knowledge Graph-Enhanced RAG Framework for Drug-Disease Discovery and Reasoning",
+      "citations": 1,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AmVmsd5A6BfQC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:7PzlFSSx8tAC",
+      "title": "UniD3: Open Knowledge Graphs and QA Benchmarks for Drug–Disease Discovery and Reasoning",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A7PzlFSSx8tAC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:IWHjjKOFINEC",
+      "title": "Highly multiplexed fluorescent imaging via fluidic-free, rapid sequential plasmonic heating activated signal exchange of DNA probes",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AIWHjjKOFINEC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:L8Ckcad2t8MC",
+      "title": "CellPert: Graph-based variational learning with biological priors for cross-dataset perturbation prediction",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AL8Ckcad2t8MC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:UebtZRa9Y70C",
+      "title": "Stable Attribution with Local Surrogate Model",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AUebtZRa9Y70C"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:dhFuZR0502QC",
+      "title": "Octave: Scale-Resolved Evaluation of Spatial Gene Expression Prediction from Histology",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AdhFuZR0502QC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:ufrVoPGSRksC",
+      "title": "Profile generation method, system and medium based on guide network text classification",
+      "citations": 0,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AufrVoPGSRksC"
+    }
+  ],
+  "trend": [
+    {
+      "at": "2026-12-14T02:14:23.633Z",
+      "citations": 339
+    }
+  ]
+}
