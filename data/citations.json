@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:28:14.555Z",
+  "generatedAt": "2026-12-16T23:43:35.462Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,25 +10,25 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-14T02:14:23.633Z"
+    "fetchedAt": "2026-12-16T23:43:35.448Z"
   },
   "metrics": {
-    "citations": 339,
-    "hIndex": 11,
+    "citations": 338,
+    "hIndex": 10,
     "i10Index": 11,
     "paperCount": 27
   },
   "period": {
-    "mode": "weekly",
+    "mode": "monthly",
     "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": 0
+    "citationDelta": -1
   },
   "papers": [
     {
       "id": "AJXeD2wAAAAJ:Tyk-4Ss8FVUC",
       "title": "Gene expression prediction from histology images via hypergraph neural networks",
-      "citations": 64,
-      "delta": 0,
+      "citations": 63,
+      "delta": -1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ATyk-4Ss8FVUC"
     },
     {
@@ -90,15 +90,15 @@
     {
       "id": "AJXeD2wAAAAJ:roLk4NBRz8UC",
       "title": "PhenoProfiler: advancing phenotypic learning for image-based drug discovery",
-      "citations": 15,
-      "delta": 0,
+      "citations": 16,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AroLk4NBRz8UC"
     },
     {
       "id": "AJXeD2wAAAAJ:qjMakFHDy7sC",
       "title": "Self-supervised hypergraph learning for enhanced multimodal representation",
-      "citations": 11,
-      "delta": 0,
+      "citations": 10,
+      "delta": -1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AqjMakFHDy7sC"
     },
     {
@@ -218,6 +218,10 @@
     {
       "at": "2026-12-14T02:14:23.633Z",
       "citations": 339
+    },
+    {
+      "at": "2026-12-15T11:58:34.170Z",
+      "citations": 338
     }
   ]
 }
