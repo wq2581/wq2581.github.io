@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:43:35.462Z",
+  "generatedAt": "2026-12-18T00:13:35.409Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-16T23:43:35.448Z"
+    "fetchedAt": "2026-12-18T00:13:35.402Z"
   },
   "metrics": {
-    "citations": 338,
+    "citations": 340,
     "hIndex": 10,
     "i10Index": 11,
     "paperCount": 27
@@ -21,14 +21,14 @@
   "period": {
     "mode": "monthly",
     "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": -1
+    "citationDelta": 1
   },
   "papers": [
     {
       "id": "AJXeD2wAAAAJ:Tyk-4Ss8FVUC",
       "title": "Gene expression prediction from histology images via hypergraph neural networks",
-      "citations": 63,
-      "delta": -1,
+      "citations": 64,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ATyk-4Ss8FVUC"
     },
     {
@@ -74,18 +74,18 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AULOm3_A8WrAC"
     },
     {
+      "id": "AJXeD2wAAAAJ:0EnyYjriUFMC",
+      "title": "HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles",
+      "citations": 18,
+      "delta": 1,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A0EnyYjriUFMC"
+    },
+    {
       "id": "AJXeD2wAAAAJ:Se3iqnhoufwC",
       "title": "Heterogeneous collaborative filtering contrastive learning for social recommendation",
       "citations": 18,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ASe3iqnhoufwC"
-    },
-    {
-      "id": "AJXeD2wAAAAJ:0EnyYjriUFMC",
-      "title": "HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles",
-      "citations": 17,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A0EnyYjriUFMC"
     },
     {
       "id": "AJXeD2wAAAAJ:roLk4NBRz8UC",
@@ -222,6 +222,10 @@
     {
       "at": "2026-12-15T11:58:34.170Z",
       "citations": 338
+    },
+    {
+      "at": "2026-12-17T14:13:35.870Z",
+      "citations": 340
     }
   ]
 }
