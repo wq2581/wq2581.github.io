@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T00:13:35.452Z",
+  "generatedAt": "2026-12-20T00:13:35.448Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-19T00:13:35.430Z"
+    "fetchedAt": "2026-12-20T00:13:35.442Z"
   },
   "metrics": {
-    "citations": 340,
+    "citations": 342,
     "hIndex": 10,
     "i10Index": 11,
     "paperCount": 27
@@ -21,7 +21,7 @@
   "period": {
     "mode": "monthly",
     "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": 1
+    "citationDelta": 3
   },
   "papers": [
     {
@@ -41,8 +41,8 @@
     {
       "id": "AJXeD2wAAAAJ:aqlVkmm33-oC",
       "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
-      "citations": 37,
-      "delta": 0,
+      "citations": 38,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AaqlVkmm33-oC"
     },
     {
@@ -62,8 +62,8 @@
     {
       "id": "AJXeD2wAAAAJ:zYLM7Y9cAGgC",
       "title": "AntiFormer: graph enhanced large language model for binding affinity prediction",
-      "citations": 25,
-      "delta": 0,
+      "citations": 26,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AzYLM7Y9cAGgC"
     },
     {
@@ -226,6 +226,10 @@
     {
       "at": "2026-12-17T14:13:35.870Z",
       "citations": 340
+    },
+    {
+      "at": "2026-12-19T02:43:35.395Z",
+      "citations": 342
     }
   ]
 }
