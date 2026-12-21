@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:13:35.448Z",
+  "generatedAt": "2026-12-21T00:13:35.467Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-20T00:13:35.442Z"
+    "fetchedAt": "2026-12-21T00:13:35.459Z"
   },
   "metrics": {
-    "citations": 342,
+    "citations": 345,
     "hIndex": 10,
     "i10Index": 11,
     "paperCount": 27
@@ -21,7 +21,7 @@
   "period": {
     "mode": "monthly",
     "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": 3
+    "citationDelta": 6
   },
   "papers": [
     {
@@ -41,8 +41,8 @@
     {
       "id": "AJXeD2wAAAAJ:aqlVkmm33-oC",
       "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
-      "citations": 38,
-      "delta": 1,
+      "citations": 39,
+      "delta": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AaqlVkmm33-oC"
     },
     {
@@ -67,25 +67,25 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AzYLM7Y9cAGgC"
     },
     {
-      "id": "AJXeD2wAAAAJ:ULOm3_A8WrAC",
-      "title": "Integration of Genetic and Imaging Data for Alzheimer's Disease Diagnosis and Interpretation",
-      "citations": 19,
-      "delta": 0,
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AULOm3_A8WrAC"
-    },
-    {
       "id": "AJXeD2wAAAAJ:0EnyYjriUFMC",
       "title": "HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles",
-      "citations": 18,
-      "delta": 1,
+      "citations": 19,
+      "delta": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A0EnyYjriUFMC"
     },
     {
       "id": "AJXeD2wAAAAJ:Se3iqnhoufwC",
       "title": "Heterogeneous collaborative filtering contrastive learning for social recommendation",
-      "citations": 18,
-      "delta": 0,
+      "citations": 19,
+      "delta": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ASe3iqnhoufwC"
+    },
+    {
+      "id": "AJXeD2wAAAAJ:ULOm3_A8WrAC",
+      "title": "Integration of Genetic and Imaging Data for Alzheimer's Disease Diagnosis and Interpretation",
+      "citations": 19,
+      "delta": 0,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AULOm3_A8WrAC"
     },
     {
       "id": "AJXeD2wAAAAJ:roLk4NBRz8UC",
@@ -230,6 +230,10 @@
     {
       "at": "2026-12-19T02:43:35.395Z",
       "citations": 342
+    },
+    {
+      "at": "2026-12-20T19:13:35.449Z",
+      "citations": 345
     }
   ]
 }
