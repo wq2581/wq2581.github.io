@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:43:35.485Z",
+  "generatedAt": "2026-12-28T01:43:35.487Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-27T01:43:35.479Z"
+    "fetchedAt": "2026-12-28T01:43:35.479Z"
   },
   "metrics": {
     "citations": 351,
