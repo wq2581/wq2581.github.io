@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:13:35.612Z",
+  "generatedAt": "2027-01-01T02:43:35.473Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,10 +10,10 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2026-12-31T02:13:35.600Z"
+    "fetchedAt": "2027-01-01T02:43:35.465Z"
   },
   "metrics": {
-    "citations": 351,
+    "citations": 350,
     "hIndex": 11,
     "i10Index": 11,
     "paperCount": 27
@@ -21,7 +21,7 @@
   "period": {
     "mode": "monthly",
     "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": 12
+    "citationDelta": 11
   },
   "papers": [
     {
@@ -41,8 +41,8 @@
     {
       "id": "AJXeD2wAAAAJ:aqlVkmm33-oC",
       "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
-      "citations": 41,
-      "delta": 4,
+      "citations": 40,
+      "delta": 3,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AaqlVkmm33-oC"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "id": "AJXeD2wAAAAJ:ZeXyd9-uunAC",
-      "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
+      "title": "MVCBench: A Multimodal Benchmark for Drug-induced Virtual Cell Phenotypes",
       "citations": 4,
       "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AZeXyd9-uunAC"
@@ -246,6 +246,10 @@
     {
       "at": "2026-12-26T01:13:35.484Z",
       "citations": 351
+    },
+    {
+      "at": "2026-12-31T03:43:35.483Z",
+      "citations": 350
     }
   ]
 }
