@@ -1,7 +1,7 @@
 {
   "schema": "citation.snapshot",
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:43:35.473Z",
+  "generatedAt": "2027-01-02T02:43:35.489Z",
   "generator": {
     "name": "CiteBeat",
     "version": "0.5.0"
@@ -10,7 +10,7 @@
     "provider": "scholar",
     "authorId": "AJXeD2wAAAAJ",
     "profileUrl": "https://scholar.google.com/citations?user=AJXeD2wAAAAJ",
-    "fetchedAt": "2027-01-01T02:43:35.465Z"
+    "fetchedAt": "2027-01-02T02:43:35.481Z"
   },
   "metrics": {
     "citations": 350,
@@ -20,8 +20,8 @@
   },
   "period": {
     "mode": "monthly",
-    "startedAt": "2026-12-14T02:14:23.633Z",
-    "citationDelta": 11
+    "startedAt": "2027-01-01T05:13:35.488Z",
+    "citationDelta": 0
   },
   "papers": [
     {
@@ -42,7 +42,7 @@
       "id": "AJXeD2wAAAAJ:aqlVkmm33-oC",
       "title": "scDrugMap: benchmarking large foundation models for drug response prediction",
       "citations": 40,
-      "delta": 3,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AaqlVkmm33-oC"
     },
     {
@@ -63,21 +63,21 @@
       "id": "AJXeD2wAAAAJ:zYLM7Y9cAGgC",
       "title": "AntiFormer: graph enhanced large language model for binding affinity prediction",
       "citations": 26,
-      "delta": 1,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AzYLM7Y9cAGgC"
     },
     {
       "id": "AJXeD2wAAAAJ:0EnyYjriUFMC",
       "title": "HECLIP: histology-enhanced contrastive learning for imputation of transcriptomics profiles",
       "citations": 19,
-      "delta": 2,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A0EnyYjriUFMC"
     },
     {
       "id": "AJXeD2wAAAAJ:Se3iqnhoufwC",
       "title": "Heterogeneous collaborative filtering contrastive learning for social recommendation",
       "citations": 19,
-      "delta": 1,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3ASe3iqnhoufwC"
     },
     {
@@ -91,7 +91,7 @@
       "id": "AJXeD2wAAAAJ:roLk4NBRz8UC",
       "title": "PhenoProfiler: advancing phenotypic learning for image-based drug discovery",
       "citations": 18,
-      "delta": 3,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3AroLk4NBRz8UC"
     },
     {
@@ -168,7 +168,7 @@
       "id": "AJXeD2wAAAAJ:7PzlFSSx8tAC",
       "title": "UniD3: Open Knowledge Graphs and QA Benchmarks for Drug–Disease Discovery and Reasoning",
       "citations": 1,
-      "delta": 1,
+      "delta": 0,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AJXeD2wAAAAJ&citation_for_view=AJXeD2wAAAAJ%3A7PzlFSSx8tAC"
     },
     {
